@@ -38,6 +38,7 @@ Databricks Bronze → Silver → Gold
 | Cloud Storage | Azure Data Lake Storage Gen2 |
 | Data Processing | Databricks, PySpark, Spark SQL |
 | Streaming | Spark Structured Streaming |
+| Pipeline Framework | Spark Declarative Pipelines (SDP) |
 | Storage Format | Delta Lake |
 | Programming | Python, SQL |
 | Dynamic SQL | Jinja Templates |
@@ -126,7 +127,7 @@ The Bronze layer is responsible for ingesting and retaining data from both batch
 - Used Spark Structured Streaming to consume incoming events.
 - Read event payloads from the Kafka `value` field.
 - Converted binary payloads into strings and parsed JSON data.
-- Created streaming tables using Spark Declarative Pipelines.
+- Used Spark Declarative Pipelines (SDP) to define and create streaming tables.
 - Configured checkpoint storage using a Databricks volume.
 
 ### Historical and Streaming Data Consolidation
@@ -173,7 +174,7 @@ The Gold layer prepares business-ready datasets using dimensional modelling and 
 
 ### Change Data Capture (CDC)
 
-Implemented CDC flows using Spark Declarative Pipelines to process changes and maintain target tables.
+Implemented CDC flows using Spark Declarative Pipelines (SDP) to process changes and maintain target tables.
 
 ### Slowly Changing Dimension (SCD)
 
@@ -193,6 +194,7 @@ This enables analytical users to track how dimension attributes change over time
 - Python-based event generation and publishing.
 - Azure Event Hubs integration with Databricks.
 - Spark Structured Streaming.
+- Spark Declarative Pipelines (SDP) for streaming table creation and CDC processing.
 - Historical and streaming data consolidation.
 - Delta Lake and Medallion Architecture.
 - Schema parsing and alignment.
@@ -217,8 +219,8 @@ This enables analytical users to track how dimension attributes change over time
 │   └── Python event producer and API implementation
 │
 ├── architecture/
-│   ├── architecture.png
-│   ├── adf-pipeline.png
-│   └── databricks-pipeline.png
+│   ├── Azure-Car-Booking-Data-Architecture.png
+│   ├── ADF_Pipeline_new.png
+│   └── DB_ETL_Pipeline.png
 │
 └── README.md
