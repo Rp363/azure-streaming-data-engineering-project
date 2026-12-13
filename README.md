@@ -10,7 +10,7 @@ The solution uses Azure Data Factory, Azure Event Hubs, Azure Data Lake Storage 
 
 The project uses two independent data ingestion paths that converge in Databricks for processing.
 
-![End-to-End Architecture](architecture/Azure Car Booking Data Architecture.png)
+![End-to-End Architecture](architecture/Azure_Car_Booking_Data_Architecture.png)
 
 ### High-Level Data Flow
 
